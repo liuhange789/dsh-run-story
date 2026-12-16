@@ -1,0 +1,37 @@
+{
+  "name": "dsh-run-story",
+  "displayName": {
+    "en": "Run Story",
+    "zh": "跑通记录"
+  },
+  "tagline": {
+    "en": "Turns one working session into a shareable page: prompts, tool calls, files touched, time and token cost, exported as a single offline HTML with keys, emails and absolute paths stripped.",
+    "zh": "把一次成功，变成能发出去的一页"
+  },
+  "description": {
+    "en": "Turns one working session into a shareable page: prompts, tool calls, files touched, time and token cost, exported as a single offline HTML with keys, emails and absolute paths stripped. Built for tutorials and bug reports.",
+    "zh": "把一次跑通的会话变成能发出去的一页：提示词、工具调用、碰过的文件、耗时和 token 成本，导出成单个离线 HTML，密钥、邮箱和绝对路径自动抹掉。写教程和报 bug 都能直接用。"
+  },
+  "tags": [
+    "dsh",
+    "share",
+    "session",
+    "report",
+    "timeline"
+  ],
+  "tools": [
+    "story_export",
+    "story_redact_preview"
+  ],
+  "commands": [
+    "story"
+  ],
+  "install": "dsh plugin --profile web add dsh-run-story",
+  "compat": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20",
+    "l5": true
+  },
+  "license": "MIT",
+  "price": 0
+}

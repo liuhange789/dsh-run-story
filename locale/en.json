@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Run Story",
+    "description": "Turns one working session into a shareable page: prompts, tool calls, files touched, time and token cost, exported as a single offline HTML with keys, emails and absolute paths stripped. Built for tutorials and bug reports."
+  }
+}
